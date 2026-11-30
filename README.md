@@ -6,7 +6,7 @@
 
 ---
 
-I'm a 16-year-old developer from Ukraine, currently studying Information Technologies in Slovakia.
+I'm a 17-year-old developer from Ukraine, currently studying Information Technologies in Slovakia.
 I build things with Python — mostly bots, web apps, and whatever side project catches my attention this week.
 
 ---
